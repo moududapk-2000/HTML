@@ -48,7 +48,7 @@ nav{
     color: aliceblue;
     transition: 0.04;
 }
-#menu ul,li a:hover {
+#menu ul li a:hover {
     background-color: blue;
     color: aqua;
     padding: 5px;

@@ -10,11 +10,11 @@
     float: left;
 }
 
-#sidebar lu li {
+#sidebar li {
     padding: 10px;
 }
 
-#sidebar lu li a {
+#sidebar  li a {
     text-decoration:none;
 }
 

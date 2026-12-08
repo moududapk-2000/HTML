@@ -2,28 +2,28 @@
     margin: 0px;
     padding: 0px;
 }
+
 #sidebar {
     width: 10%;
     height: 100vh;
-    float: left;
     background-color: aquamarine;
+    float: left;
 }
-#sidebar ul li a {
-    text-decoration: none;
-}
+
 #sidebar ul li {
     padding: 10px;
 }
 
+#ul li a {
+    text-decoration: none;
+}
 
 #content {
     width: 90%;
     height: 100vh;
     float: right;
-    background-color: beige;
+    background-color: bisque;
 }
-
-
 
 iframe {
     width: 100%;

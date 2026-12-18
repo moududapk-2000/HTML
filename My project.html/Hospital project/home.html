@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
     integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
     crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -29,28 +30,33 @@
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0" style="font-size: 20px;">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="home.html" target="_self">Home</a>
+          <!-- hover start -->
+          <div id="menu">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0" style="font-size: 20px;">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="home.html" target="_self">Home</a>
 
-            </li>
+              </li>
 
-            <li class="nav-item">
-              <a class="nav-link active" href="#" target="_self">About Us</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#" target="_self">Find a Doctor</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#" target="_self">Our Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#" target="_self">Patient container</a>
-            </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#" target="_self">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#" target="_self">Find a Doctor</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#" target="_self">Our Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#" target="_self">Patient Care Service</a>
+              </li>
 
-            <li class="nav-item">
-              <a class="nav-link active" href="#" target="_self">Contact</a>
-            </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#" target="_self">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <!-- hover end -->
         </div>
         <div>
           <form>
@@ -66,7 +72,7 @@
   <!-- nav end -->
 
   <!-- carosol part start -->
-  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
     <div class="carousel-indicators">
       <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
         aria-current="true" aria-label="Slide 1"></button>
@@ -183,54 +189,194 @@
       </div>
       <div class="col" style="background-color: rgb(226, 116, 116);">
         <i class="fa-solid fa-heart-circle-bolt"></i>
-        <h4>CARDIAC SERVICE</h4>
+        <h4>DIABETES & ENDOCRINOLOGY SERVICE</h4>
       </div>
     </div>
   </div>
   <br>
   <hr>
   <!-- grid sector end -->
-  <!-- doctor card start -->
-  <div class="d-flex justify-content-around p-5">
-    <div class="row">
-      <div class="col-sm-4">
-        <div class="card">
-          <img src="images/doctors squad1.webp" alt="Doctors">
-          <div class="card-body">
-            <strong>
-              <h5 class="card-title" style="color: rgb(187, 98, 15);">Nephrology Unit</h5>
-            </strong>
-            <p class="card-text">Ibn Sina Specialized Hospital, Dhanmondi,<strong>Dhaka</strong>
-            </p>
-            <a href="#" class="btn btn-primary">Visit Our Site</a>
+
+
+  <!-- photo slide show start -->
+  <div class="container-fluid mt-5">
+
+    <h2 class="text-center mb-4">Our Doctors</h2>
+
+    <div class="product-slider">
+
+      <div class="product-track">
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Dr. A. S. M. Salimullah.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Prof.Dr.Md.Rais Uddin Mondol</h3>
+              <big style="font-size: medium;">MBBS, FCPS (Medicine), MD (Cardiology), Fellow (WHO)</big>
+              <h3 style="color: red; font-size: medium;">Cardiology, Heart Diseases, Rheumatic Fever, Hypertension &
+                Medicine Specialist</h3>
+              <h6>Professor & Head, Cardiology</h6>
+              <big>Rajshahi Medical College & Hospital</big>
+
+              <button class="btn btn-primary">View Profile</button>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="col-sm-4">
-        <div class="card">
-          <img src="images/doctors squad2.avif" alt="Doctors">
-          <div class="card-body">
-            <h5 class="card-title" style="color: rgb(252, 94, 94);">Cardiology Unit</h5>
-            <p class="card-text"> Ibn Sina Diagnostic & Consultation Center,<strong>Rajshahi</strong>
-            </p>
-            <a href="#" class="btn btn-primary">Visit Our Site</a>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/DR. FARZANA NAZ.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">DR. FARZANA NAZ</h3>
+              <big style="font-size: medium;">MBBS, MCPS (Medicine), D-CARD (DU), MD (Cardiology)</big>
+              <h3 style="color: red;font-size: medium; ">MBBS, MCPS (Medicine), D-CARD (DU), MD (Cardiology)</h3>
+              <h6>Professor & Head, Cardiology</h6>
+              <big>Islami Bank Medical College & Hospital</big>
+
+              <button class="btn btn-primary">View Profile</button>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="col-sm-4">
-        <div class="card">
-          <img src="images/doctors squad4.jpg" alt="Doctors">
-          <div class="card-body">
-            <h5 class="card-title" style="color: rgb(103, 103, 214);">Neuro Medicine Umit</h5>
-            <p class="card-text">Ibn Sina Diagnostic & Consultation Center,<strong>Chattogram</strong>
-            </p>
-            <a href="#" class="btn btn-primary">Visit Our Site</a>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Dr. Md. Mostafizur Rahman.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Md. Mostafizur Rahman</h3>
+              <big style="font-size: medium;">MBBS, DCH (BSMMU), FCPS (Pediatrics)</big>
+              <h3 style="color: red;font-size: medium;">Newborn, Adolescent & Child Diseases Specialist</h3>
+              <h6>Professor & Head, Pediatrics</h6>
+              <big>Rajshahi Medical College & Hospital</big>
+
+              <button class="btn btn-primary">View Profile</button>
+            </div>
           </div>
         </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Dr. Shamsun Nahar.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Shamsun Nahar</h3>
+              <big style="font-size: medium;">MBBS, DCH, MRCP (UK), FRCP (EDIN), FAAP (USA), MAC, DTMH</big>
+              <h3 style="color: red;font-size: medium;">Newborn, Adolescent & Child Diseases Specialist</h3>
+              <h6>Former Professor & Head, Pediatrics</h6>
+              <big>Rajshahi Medical College & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Dr. Syed Masud Reza.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Syed Masud Reza</h3>
+              <big style="font-size: medium;">BDS, BCS (Health), FCPS (Orthodontics & Dentofacial Orthopedics)</big>
+              <h3 style="color: red;font-size: medium;">Oral & Dental Surgeon (Orthodontist)</h3>
+              <h6>Consultant (Orthodontics)</h6>
+              <big>Rajshahi Medical College & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Doctor Sathi akhtar.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Tasneem Ara</h3>
+              <big style="font-size: medium;">MBBS, MPhil, FCPS (Hematology)
+                Training on Advance Hematology & Bone Marrow Transplant (Bangkok & USA)</big>
+              <h3 style="color: red;font-size: medium;">Blood Diseases, Blood Cancer & Bone Marrow Transplant Specialist
+              </h3>
+              <h6>Associate Professor, Hepatology</h6>
+              <big>Dhaka Medical College & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Professor Dr. Muhammad Siraj-ul-Islam.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Muhammad Siraj-ul-Islam</h3>
+              <big style="font-size: medium;">MBBS, DMRT, Fellow-IAEA (Korea)</big>
+              <h3 style="color: red;font-size: medium;">Cancer Specialist</h3>
+              <h6>Professor, Oncology</h6>
+              <big>National Institute of Cancer Research & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Professor Dr. Rafiqul Islam.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Professor Dr. Rafiqul Islam</h3>
+              <big style="font-size: medium;"> MBBS, D-CARD (NICVD), FACC (USA), Fellow Cardiology (Italy & Korea)</big>
+              <h3 style="color: red;font-size: medium;">Cardiology, Rheumatic Fever & Medicine Specialist</h3>
+              <h6>Former Professor & Unit Head, Cardiology</h6>
+              <big>National Institute of Cardiovascular Diseases & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Doctor 222.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Mohsin Ahmed</h3>
+              <big style="font-size: medium;">MBBS, MD (Cardiology), FACC (USA), Fellow (WHO)</big>
+              <h3 style="color: red;font-size: medium;">Cardiology & Medicine Specialist</h3>
+              <h6>Professor, Cardiology</h6>
+              <big>Bangladesh Medical College & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/Doctor 3333.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Dr. Md. Monsurul Haque</h3>
+              <big style="font-size: medium;">MBBS, MD (Cardiology), USMLE (USA)</big>
+              <h3 style="color: red;font-size: medium;">Clinical & Interventional Cardiology Specialist</h3>
+              <h6>Associate Professor, Cardiology</h6>
+              <big>National Institute of Cardiovascular Diseases & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="card">
+            <img src="images/SayedAlfasany1782404002.jpg" class="card-img-top">
+            <div class="card-body text-center">
+              <h3 style="color: rgb(10, 115, 156);">Prof. Dr. S.M. Siddiqur Rahman</h3>
+              <big style="font-size: medium;">MBBS (Dhaka), D-CARD (DU), MD (Cardiology), FACC (USA)</big>
+              <h3 style="color: red;font-size: medium;">Clinical & Interventional Cardiologist</h3>
+              <h6>Former Professor, Cardiology</h6>
+              <big>National Institute of Cardiovascular Diseases & Hospital</big>
+              <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+
+
+
       </div>
+
     </div>
+
   </div>
-  <!-- doctor card end -->
+  <!-- photo slide show end -->
+
+
   <!-- care and amenties start -->
   <div class="container p-3">
     <div class="row my-3 ">
@@ -264,24 +410,24 @@
 
   </div>
   <!-- care and amenties end -->
+  <!-- Home section end -->
 
   <!-- adout part start -->
   <!-- Notice start -->
 
-<div class="container py-4 d-flex justify-content-center">
-    <div class="card p-4 text-center mx-auto"
-        style="background-color: rgb(219, 226, 226);
+  <div class="container py-4 d-flex justify-content-center">
+    <div class="card p-4 text-center mx-auto" style="background-color: rgb(219, 226, 226);
         border-radius: 30px;
         width: 70%;
         min-height: 90vh;">
 
-        <div class="card-body" style="text-align: justify;">
+      <div class="card-body" style="text-align: justify;">
 
-            <div style="color: rgb(179, 24, 132);">
-                <h2 class="text-center">About The Ibn Sina Trust</h2>
-            </div>
+        <div style="color: rgb(179, 24, 132);">
+          <h2 class="text-center">About The Ibn Sina Trust</h2>
+        </div>
 
-            <p>
+        <p>
           The Ibn Sina Trust started its journey in June 1980 with a noble vision “To serve the humanity”. The trust has
           agreed upon to provide healthcare service to the people of Bangladesh at affordable cost. At the early of its
           commencement, few dedicated social workers of Bangladesh came together and had been united with a strong
@@ -314,18 +460,104 @@
             Asia</small>. World famous Siemens-Germany, General Electronic-USA, Olympus Japan, Kiazon Japan, Nihonkoden
           Japan, and Fuji Japan are our proud suppliers.</p>
 
-        </div>
+      </div>
     </div>
-</div>
+  </div>
 
 
 
   <br>
   <br>
   <!-- Notice end -->
+  <!-- present unit start -->
+  <div class="container p-3">
+    <div
+      style="box-sizing: border-box; background-color: rgba(14, 106, 182, 0.521); color: rgb(179, 42, 8); align-items: center ;">
+      <h1 class="text-center ">Present Units</h1>
+
+    </div>
+
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center">
+        <img class="w-75" src="images/ibn sina vobon.webp" alt="It Program">
+      </div>
+
+      <div class="col-md-8">
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                Ibn Sina Diagnostic & Imaging Center, <strong>Dhanmondi</strong>
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                House 48, Road 9/A, Dhanmondi, Dhaka-1209
+
+                +88 02 48115270-2, +88 02 48114040-1, +88 02 9101950-2, +88 02 9102024-5, +88 02 88111231,
+                +88 02 88111234, +88 02 88111247, +88 02 88111152, +88 02 88111884, +88 09610010615
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Ibn Sina Diagnostic & Consultation Center,<strong>Rajshahi</strong>
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Ibn Sina Diagnostic and Consultation Center, Rajshahi is House # 223 & 224, Kazihata
+                (opposite the Television Centre), Rajpara, Rajshahi-6201, Bangladesh (near C & B Mor and
+                Rajshahi Medical College Hospital).
+                • Hotline / Appointments: 09610-009636
+                • Hours: Daily, 7:00 AM – 11:00 PM
+                • Details: See the Ibn Sina Diagnostic & Consultation Center, Rajshahi page for service
+                details.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Ibn Sina Diagnostic & Consultation Center,<strong> Chattogram</strong>
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Panchlaish, Chattogram
+
+                H#12/A, Road#02, Katalganj R/A, Panchlaish, Chattogram
+
+                HOTLINE:09610009622 Phone : +02334455151-4; For Serial : 09610009622, 01886610115; Customer
+                Care: 01886610117 (7:00 AM to 11:00 PM)
+
+                ibnsinactg18@gmail.com
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  </div>
+
+  <!-- present unit end -->
+  <br>
   <!-- Quality start -->
 
-  <div class="container py-3 border border-info border-3 rounded p-5 ">
+  <div class="container py-3 border border-3 rounded p-5 ">
     <div class="row p-3px">
       <div
         style="box-sizing: border-box; background-color: rgba(201, 80, 90, 0.521); color: green; align-items: center ;">
@@ -406,106 +638,479 @@
         Program, Instrumentation Improvement Program and Quality Improvement Program.
 
       </p>
-
-
-
     </div>
 
   </div>
+  <br>
   <br>
 
 
   <!-- Quality end -->
   <!-- adout part end -->
-  <!-- present unit start -->
-   <hr>
-   <div class="container p-3"> 
-      <div
-        style="box-sizing: border-box; background-color: rgba(14, 106, 182, 0.521); color: rgb(179, 42, 8); align-items: center ;">
-        <h1 class="text-center ">Present Units</h1>
+
+  <!-- Find a doctor part start -->
+  <div class="container">
+    <div
+      style="box-sizing: border-box; background-color: rgba(14, 106, 182, 0.521); color: rgb(179, 42, 8); align-items: center ;">
+      <h1 class="text-center ">FIND YOUR DOCTOR:</h1>
+    </div>
+    <!-- doctor card start -->
+    <div class="d-flex justify-content-around p-5">
+      <div class="row">
+        <div class="col-sm-4">
+          <div class="card">
+            <img src="images/doctors squad1.webp" alt="Doctors">
+            <div class="card-body">
+              <strong>
+                <h5 class="card-title" style="color: rgb(187, 98, 15);">Nephrology Unit</h5>
+              </strong>
+              <p class="card-text">Ibn Sina Specialized Hospital, Dhanmondi,<strong>Dhaka</strong>
+              </p>
+              <a href="#" class="btn btn-primary">Visit Our Site</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="card">
+            <img src="images/doctors squad2.avif" alt="Doctors">
+            <div class="card-body">
+              <h5 class="card-title" style="color: rgb(252, 94, 94);">Cardiology Unit</h5>
+              <p class="card-text"> Ibn Sina Diagnostic & Consultation Center,<strong>Rajshahi</strong>
+              </p>
+              <a href="#" class="btn btn-primary">Visit Our Site</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="card">
+            <img src="images/doctors squad4.jpg" alt="Doctors">
+            <div class="card-body">
+              <h5 class="card-title" style="color: rgb(103, 103, 214);">Neuro Medicine Umit</h5>
+              <p class="card-text">Ibn Sina Diagnostic & Consultation Center,<strong>Chattogram</strong>
+              </p>
+              <a href="#" class="btn btn-primary">Visit Our Site</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- doctor card end -->
+    <div class="row">
+
+      <h3 class="text-center" style="color: blueviolet;">Department Wise</h3>
+      <div class="col-md-6">
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Select Your Branch</strong></label>
+          <select style="background-color: rgb(214, 233, 225);">
+            <option value=""> Branch Name</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Rajshahi</option>
+            <option value="">Ibn Sina Specialized Hospital, Dhanmondi,Dhaka</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Chattogram</option>
+          </select>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Select Your Department</strong></label>
+          <select style="background-color: rgb(214, 233, 225);">
+            <option value="">Department Name</option>
+            <option value="">Nephrology Unit</option>
+            <option value="">Cardiology Unit</option>
+            <option value="">Neuro Medicine Unit</option>
+            <option value="">Medicine & Diabetes Unit</option>
+            <option value="">Biochemistry & Molecular Unit</option>
+          </select>
+          <br> <br>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
 
       </div>
 
-  <div class="row align-items-center">
-    <div class="col-md-4 text-center">
-      <img class="w-75" src="images/ibn sina vobon.webp" alt="It Program">
     </div>
+    <br>
+    <hr>
+    <br>
 
-    <div class="col-md-8">
-      <div class="accordion" id="accordionExample">
-        <div class="accordion-item">
+    <div class="row">
 
-          <h2 class="accordion-header" id="headingOne">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
-              aria-expanded="true" aria-controls="collapseOne">
-              Ibn Sina Diagnostic & Imaging Center, <strong>Dhanmondi</strong>
-            </button>
-          </h2>
-          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
-            data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              House 48, Road 9/A, Dhanmondi, Dhaka-1209
+      <h3 class="text-center" style="color: blueviolet;">Doctor Name Wise</h3>
+      <div class="col-md-6">
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Select Your Branch</strong></label>
+          <select style="background-color: rgb(214, 233, 225);">
+            <option value=""> Branch Name</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Rajshahi</option>
+            <option value="">Ibn Sina Specialized Hospital, Dhanmondi,Dhaka</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Chattogram</option>
+          </select>
 
-              +88 02 48115270-2, +88 02 48114040-1, +88 02 9101950-2, +88 02 9102024-5, +88 02 88111231,
-              +88 02 88111234, +88 02 88111247, +88 02 88111152, +88 02 88111884, +88 09610010615
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingTwo">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-              Ibn Sina Diagnostic & Consultation Center,<strong>Rajshahi</strong>
-            </button>
-          </h2>
-          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
-            data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              Ibn Sina Diagnostic and Consultation Center, Rajshahi is House # 223 & 224, Kazihata
-              (opposite the Television Centre), Rajpara, Rajshahi-6201, Bangladesh (near C & B Mor and
-              Rajshahi Medical College Hospital).
-              • Hotline / Appointments: 09610-009636
-              • Hours: Daily, 7:00 AM – 11:00 PM
-              • Details: See the Ibn Sina Diagnostic & Consultation Center, Rajshahi page for service
-              details.
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingThree">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-              Ibn Sina Diagnostic & Consultation Center,<strong> Chattogram</strong>
-            </button>
-          </h2>
-          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
-            data-bs-parent="#accordionExample">
-            <div class="accordion-body">
-              Panchlaish, Chattogram
+        </form>
 
-              H#12/A, Road#02, Katalganj R/A, Panchlaish, Chattogram
+      </div>
 
-              HOTLINE:09610009622 Phone : +02334455151-4; For Serial : 09610009622, 01886610115; Customer
-              Care: 01886610117 (7:00 AM to 11:00 PM)
-
-              ibnsinactg18@gmail.com
-            </div>
-          </div>
-        </div>
+      <div class="col-md-6">
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Doctor name</strong></label>
+          <input type="text" style="background-color: rgb(214, 233, 225);">
+          <br> <br>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
 
       </div>
 
     </div>
+    <br>
+    <br>
+    <br>
+    <br>
+
+  </div>
+
+  <!-- Find a doctor part end -->
+
+  <!-- our service part start -->
+  <div class="container mt-3 py-3">
+    <div
+      style="box-sizing: border-box; background-color: rgba(6, 95, 168, 0.521); color: rgb(230, 72, 33); align-items: center ;">
+      <h1 class="text-center ">OUR SERVICES:</h1>
+    </div>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="images/Hospital service 01.png" alt="Hospital Services" width="75%">
+
+      </div>
+      <div class="col-md-6" style="text-align: justify;">
+        <h4 class="text-center" style="color: rgb(38, 139, 197);">HOSPITAL SERVICE</h4>
+
+        <p>The hospital is providing cardiology services by 2 modern cath-lab and round the clock CCU facility including
+          cardiac surgery (Adult & Pediatric) by 2 cardiac OT by renowned cardiologists and cardiac surgeons. This
+          hospital has its own stoke units with DSA and stanting with coiling facility. Vascular surgery with PAG,
+          Stenting and Laser services is another service of this hospital.</p>
+
+
+      </div>
+
+    </div>
+
+    <hr>
+    <div class="row align-items-center">
+
+      <div class="col-md-6" style="text-align: justify;">
+        <h4 class="text-center" style="color: rgb(38, 139, 197);">SURGERY PACKAGES</h4>
+
+        <p>The Ibn Sina Trust loves to take challenge to diagnosis the disease and offering treatment to the patient. We
+          offer the best Radiology and imaging services to the patient with industry latest 3 Tesla MRI, Acquisition,
+          Multi slice CT Scan, Digital 100 msH X Ray 4D Ultrasonography and others. We are the pioneer in 1.5 Tesla MRI
+          and 128 Slice CT scan in Bangladesh. A group of well educated experienced consultants with European and North
+          American degrees are working hard to verify the reports.</p>
+
+
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="images/surgery packege.avif" alt="SURGERY PACKAGES" width="75%">
+
+      </div>
+
+    </div>
+    <hr>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="images/diagonostic service.png" alt="DIAGNOSTIC SERVICES" width="75%">
+
+      </div>
+      <div class="col-md-6" style="text-align: justify;">
+        <h4 class="text-center" style="color: rgb(38, 139, 197);">DIAGNOSTIC SERVICES</h4>
+
+        <p>Ibn Sina Diagnostic Laboratory having a state of art technology for medical diagnostic laboratory which
+          included Aptio Automation, Orthoclinical Diagnostics & Dia Sorin system for Biochemistry & Immunology. Also,
+          have Sebia electrophoresis (capillary), Biorad HPLC base HbA1c analyzer & Allergy Analyzer (64 allergens).
+          Molecular Diagnostics using Gene Xpert, Rotor-Gene Q (Qiagen), CFx96 (BioRad), AMPLIlab (Adaltis) and Molbio
+          System for PCR base diagnosis.</p>
+
+
+      </div>
+
+    </div>
+    <hr>
+    <div class="row align-items-center">
+
+      <div class="col-md-6" style="text-align: justify;">
+        <h4 class="text-center" style="color: rgb(38, 139, 197);">DIABETES & ENDOCRINOLOGY SERVICE</h4>
+
+        <p>Diabetes (diabetes mellitus) is classed as a metabolism disorder. Metabolism refers to the way our bodies use
+          digested food for energy and growth.</p>
+
+
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="images/diabetecs service.png" alt="DIABETES & ENDOCRINOLOGY SERVICE" width="75%">
+
+      </div>
+
+    </div>
+
+  </div>
+  <br>
+  <br>
+  <br>
+  <!-- our service part end -->
+
+  <!-- patient Care service start -->
+  <div class="container">
+    <div
+      style="box-sizing: border-box; background-color: rgba(14, 106, 182, 0.521); color: rgb(179, 42, 8); align-items: center ;">
+      <h1 class="text-center ">PATIENT CARE SERVICE</h1>
+    </div>
+
+    <div class="row">
+
+      <h3 class="text-center" style="color: blueviolet;">Find Patient Information</h3>
+      <div class="col-md-6">
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Select Your Branch</strong></label>
+          <select style="background-color: rgb(214, 233, 225);">
+            <option value=""> Branch Name</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Rajshahi</option>
+            <option value="">Ibn Sina Specialized Hospital, Dhanmondi,Dhaka</option>
+            <option value="">Ibn Sina Diagnostic & Consultation Center,Chattogram</option>
+          </select>
+        </form>
+      </div>
+      <div class="col-md-6">
+
+        <form action="">
+          <label> <strong style="color: rgb(76, 12, 136);">Input Patient ID</strong></label>
+          <input type="text" style="background-color: rgb(214, 233, 225);">
+          <br> <br>
+          <button type="submit" class="btn btn-primary">Search</button>
+
+        </form>
+      </div>
+    </div>
+    <br>
+    <hr>
+    <br>
+    <h3 class="text-center" style="color: blueviolet;">Doctors Appointment Section</h3>
+    <br>
+
+
+    <div class="card  bg-light shadow-sm rounded-3 border-0">
+      <div class="card-body p-4">
+        <h4 class="card-title text-center" style="color: rgb(223, 76, 108);">Appointment Form</h4>
+        <form action="">
+          <div class="row g-3">
+
+            <div class="col-md-6">
+              <label class="form-label">Patient Name</label>
+              <input type="text" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Gender</label><br>
+              <input type="radio" class="form-check-input" name="Gender"><span>Male</span>
+              <input type="radio" class="form-check-input" name="Gender"><span>Female</span>
+              <input type="radio" class="form-check-input" name="Gender"><span>Others</span>
+            </div>
+            <br>
+            <div class="col-md-6">
+              <label class="form-label">Date Of Birth</label>
+              <input type="date" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Mobile Number</label>
+              <input type="text" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <br>
+            <div class="col-md-6">
+              <label class="form-label">Appointment Date</label>
+              <input type="date" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Preferred Time</label>
+              <input type="time" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <br>
+            <div class="col-md-6">
+              <label class="form-label">Select Department</label>
+              <select class="form-select">
+                <option value="">Department Name</option>
+                <option value="">Medicine</option>
+                <option value="">Neuromedicine</option>
+                <option value="">Cardiology</option>
+                <option value="">Gastroenterology & Liver</option>
+                <option value="">Nephrology</option>
+                <option value="">------</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Select Doctor</label>
+              <select class="form-select">
+                <option value="">Doctor Name</option>
+                <option value="">Prof. Dr. Nurul Alam Bashar</option>
+                <option value="">Prof. Dr. Zafor Md. Masud</option>
+                <option value="">Prof. Dr. Muhammad Abdullahel Kafi</option>
+                <option value="">Prof. Dr. Fatema Begum </option>
+                <option value="">Prof. Dr. Khaleda Akhter</option>
+                <option value="">------</option>
+              </select>
+            </div>
+            <br>
+            <div class="col-md-6">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="Enter Patient Name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Select Branch</label>
+              <select class="form-select">
+                <option value="">Branch Name</option>
+                <option value="">Ibn Sina Diagnostic & Consultation Center,Rajshahi</option>
+                <option value="">Ibn Sina Specialized Hospital, Dhanmondi,Dhaka</option>
+                <option value="">Ibn Sina Diagnostic & Consultation Center,Chattogram</option>
+                <option value="">------</option>
+              </select>
+            </div>
+            <br>
+            <div class="col-md-12">
+              <label class="form-label">Problem Description</label>
+              <textarea class="form-control" rows="4" placeholder="Describe Your Problem"></textarea>
+            </div>
+            <br>
+            <div class="col-md-6">
+            </div>
+            <div class="col-md-6 text-end">
+              <button type="reset" class="btn-primary">Reset</button> <button type="submit"
+                class="btn-primary">Submit</button>
+            </div>
+
+
+          </div>
+        </form>
+      </div>
+    </div>
+
+
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <!-- patient Care service end -->
+
+
+
+  <!-- contact part srart -->
+  <div class="container p-3"
+    style="background-image: linear-gradient(to right, rgb(242, 244, 245) , rgb(214, 228, 235))">
+    <div
+      style="box-sizing: border-box; background-color: rgba(6, 95, 168, 0.521); color: rgb(230, 72, 33); align-items: center ;">
+      <h1 class="text-center ">CONTACT US</h1>
+    </div>
+    <div class="row">
+      <div class="col-md-4 border border-primary border-3 rounded p-5">
+        <p>
+        <h3>Ibn Sina Diagnostic & Imaging Center, <strong>Dhanmondi</strong></h3>
+        </p>
+        <address> House 48, Road 9/A, Dhanmondi, Dhaka-1209 </address>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:+88 02 48115270-2,"
+            class="text-decoration-none"> +88 02 48115270-2,</a></p>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:+88 03 38115270-3,"
+            class="text-decoration-none"> +88 03 38115270-3,</a></p>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:+88 04 48115270-4,"
+            class="text-decoration-none"> +88 04 48115270-4,</a></p>
+        <p> <strong> <i class="fa-solid fa-envelope text-primary"></i></strong> <a href="mailto:ibnsinadha18@gmail.com"
+            class="text-decoration-none">mailto:ibnsinadha18@gmail.com</a></p>
+        <p><strong><i class="fa-brands fa-firefox text-primary"></i></strong> <a href="https://ibnsina.com"
+            target="_blank" class="text-decoration-none">ibnsina.com</a></p>
+
+      </div>
+
+
+      <div class="col-md-8 border border-primary border-3 rounded p-5 ">
+        <h1 class="text-center fw-800">Our Location</h1>
+        <hr>
+        <div class="row my-5 border-3 rounded- border border-info">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.057401361049!2d90.36969527507244!3d23.745332388971622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf4c7e991d9d%3A0x20f7b036da6fffbc!2sThe%20Ibn%20Sina%20Trust!5e0!3m2!1sen!2sbd!4v1797623280861!5m2!1sen!2sbd"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+      </div>
+    </div>
+    <hr class="=border-0 opacity-100" style="height: 5px; color: black;">
+
+
+    <div class="row">
+      <div class="col-md-4 border border-primary border-3 rounded p-5">
+        <p>
+        <h3> Ibn Sina Diagnostic & Consultation Center,<strong>Rajshahi</strong></h3>
+        </p>
+        <address> House # 223 & 224, Kazihata (opposite the Television Centre), Rajpara, Rajshahi-6201, Bangladesh (near
+          C & B Mor and Rajshahi Medical College Hospital). </address>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:09610-009636,"
+            class="text-decoration-none"> 09610-009636,</a></p>
+        <p> <strong> <i class="fa-solid fa-envelope text-primary"></i></strong> <a href="mailto:ibnsinaraj18@gmail.com"
+            class="text-decoration-none">mailto:ibnsinaraj18@gmail.com</a></p>
+        <p><strong><i class="fa-brands fa-firefox text-primary"></i></strong> <a href="https://ibnsina.com"
+            target="_blank" class="text-decoration-none">ibnsina.com</a></p>
+
+      </div>
+
+
+      <div class="col-md-8 border border-primary border-3 rounded p-5 ">
+        <h1 class="text-center fw-800">Our Location</h1>
+        <hr>
+        <div class="row my-5 border-3 rounded- border border-info">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3634.3590954683605!2d88.5787957!3d24.3688084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fbefd234cd60c5%3A0x548b1a99ff105bf1!2sIbn%20Sina%20Diagnostic%20and%20Consultation%20Center%2C%20Rajshahi!5e0!3m2!1sen!2sbd!4v1797625602739!5m2!1sen!2sbd"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+      </div>
+    </div>
+    <hr class="=border-0 opacity-100" style="height: 5px; color: black;">
+
+
+    <div class="row">
+      <div class="col-md-4 border border-primary border-3 rounded p-5">
+        <p>
+        <h3>Ibn Sina Diagnostic & Consultation Center,<strong> Chattogram</strong></h3>
+        </p>
+        <address> Panchlaish, Chattogram H#12/A, Road#02, Katalganj R/A, Panchlaish, Chattogram </address>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:09610009622,"
+            class="text-decoration-none"> 09610009622,</a></p>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:01886610115,"
+            class="text-decoration-none"> 01886610115,</a></p>
+        <p> <strong> <i class="fa-solid fa-phone text-primary"></i></strong> <a href="tel:01886610117,"
+            class="text-decoration-none"> 01886610117,</a></p>
+        <p> <strong> <i class="fa-solid fa-envelope text-primary"></i></strong> <a href="mailto:ibnsinacha18@gmail.com"
+            class="text-decoration-none">mailto:ibnsinacha18@gmail.com</a></p>
+        <p><strong><i class="fa-brands fa-firefox text-primary"></i></strong> <a href="https://ibnsina.com"
+            target="_blank" class="text-decoration-none">ibnsina.com</a></p>
+
+      </div>
+
+
+      <div class="col-md-8 border border-primary border-3 rounded p-5 ">
+        <h1 class="text-center fw-800">Our Location</h1>
+        <hr>
+        <div class="row my-5 border-3 rounded- border border-info">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d236153.61522570817!2d91.81903704999999!3d22.35739545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30acd8a64095dfd3%3A0x5015cc5bcb6905d9!2sChattogram!5e0!3m2!1sen!2sbd!4v1797625238833!5m2!1sen!2sbd"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+      </div>
     </div>
 
   </div>
 
-  </div>
-
-  <!-- present unit end -->
+  <!-- contact part end -->
 
 
   <!-- footer start -->
+  <br><br>
   <div class="container-fluid" style="background-color: rgb(182, 179, 179);">
 
     <footer class="py-5">
